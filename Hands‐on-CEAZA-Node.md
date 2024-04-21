@@ -9,7 +9,7 @@ You will need some materials, software and devices listed below to follow this t
 * 3mm flathead screwdriver.
 
 
-# Prepareing your laptop 
+# Prepare your laptop 
 CEAZAnode its built in ESP32 microcontroller, so you must instal drivers for ESP32 on your Arduino IDE. More details [here](https://github.com/adgallardoa/ESP32_Workshop/wiki/Preparing-Arduino-for-ESP32).
 
 Before start programming its necesary install below external libraries:
@@ -641,7 +641,7 @@ void loop() {
 
 # 5. Datalogging system
 This example has extremely long and complex code.
-To simplify its understanding, it has been divided into two parts. The first corresponds to the main code, where the highest level tasks are performed and the second code is responsible for managing the hardware and the extra low-level libraries.
+To simplify its understanding, it has been divided into two parts. The first corresponds to the main code, where the highest level tasks are performed. You can find the latest version od the main code `DATALOGGER_TEST.ino` [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/DATALOGGER_TEST/DATALOGGER_TEST.ino), and the second code is responsible for managing the hardware and the extra low-level libraries. You can find the latest version of that part of code [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/DATALOGGER_TEST/system.h).
 The second code must be called `system.h` and must be at the same folder than the main code.
 
 ```
