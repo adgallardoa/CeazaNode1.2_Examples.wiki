@@ -123,6 +123,7 @@ void loop() {
 
 # 2. Vin - PCB Temperature
 This sketch shows you the capability of device to measure its input voltage and the PCB temperature.
+You can find te latest version of the code [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/VIN_TEMP_MONITOR/VIN_TEMP_MONITOR.ino).
 
 ```
 /*
