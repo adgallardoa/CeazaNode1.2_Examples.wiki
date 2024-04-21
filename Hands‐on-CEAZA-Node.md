@@ -31,6 +31,7 @@ Most of examples of this workshop doesn't require more external components than 
 
 # 1. LED - Buzzer
 The most basic programs you can run on your device!
+you can find the latst version of ths code [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/LED-BUZZER/LED-BUZZER.ino).
 
 ```
 /*
@@ -245,6 +246,7 @@ void loop() {
 CEAZAnode its built-in GNSS receiver module, which allows you get the exact date - time, know your geographic information and speed.
 When you use the GNSS module it's very important the device have free sight to the sky.
 The GNSS antenna its on the back side of the device's case.
+You can fin the latest version of this code [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/GNSS_TEST/GNSS_TEST.ino).
 
 ```
 /*
@@ -447,6 +449,7 @@ bool extractNMEAData(String response, String* dataArray, int dataCount)
 There are a large number of measuring instruments on the market which communicate through serial communication over RS-485. This is why the node has an integrated RS-485 driver.
 In this example, an RS-485 wired network will be created between all workshop participants, where you will be able to chat with each other through this channel.
 The RS-485 channel is half-duplex, so it is very important that only data from one device circulates at a time. Otherwise, data collision will occur and message integrity will be lost.
+You can find th last version of thic code [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/blob/main/EXAMPLES/RS-485_CHAT_TEST_HW1.2/RS-485_CHAT_TEST_HW1.2.ino).
 
 
 ```
@@ -518,6 +521,10 @@ void loop() {
 ```
 
 # 4. Wireless communication LoRa
+As same of previous exaple, you can chat with others participants near you but now you don't need to be conected by a wire!.
+this type of communiction woks by half-duplex as well. 
+Be carefull with the data you transmit because anyone within the range with a LoRa receiver device will be able to read your messages.
+Since we're using a free band please remember not monopolize the use of the channel (RF band at 915MHz).
 
 
 ```
@@ -1175,5 +1182,6 @@ void systemInit(void){
 ```
 
 
-
+At this point you know the node capabilities and you're ready to start with your own programs at CEAZA node V1.2.
+The used microcontroller it's compatible with other kind of programming enviroments such microPython or RTOS enviromets (we're not tested those tools on the node yet).
 
