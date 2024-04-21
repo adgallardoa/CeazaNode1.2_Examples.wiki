@@ -13,7 +13,7 @@ You will need some materials, software and devices listed below to follow this t
 CEAZAnode its built in ESP32 microcontroller, so you must instal drivers for ESP32 on your Arduino IDE. More details [here](https://github.com/adgallardoa/ESP32_Workshop/wiki/Preparing-Arduino-for-ESP32).
 
 Before start programming its necesary install below external libraries:
-* `Winbond W25N` by Cameron Houston
+* `Winbond W25N` by Cameron Houston modified. You can download source code from [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/tree/main/DOCUMENTS/Winbond_W25N) and save it on project's folder.
 * `LoRa` by [sandeepmistry](https://github.com/sandeepmistry)
 
 If the installed windbond library doesn't work, you can download an improved version [here](https://github.com/adgallardoa/CeazaNode1.2_Examples/tree/main/DOCUMENTS/Winbond_W25N)
@@ -349,7 +349,7 @@ void loop() {
 
 
 //=================================================================================================
-//  READ SWARM MODULE MESSAGES
+//  READ NMEA MESSAGES
 //=================================================================================================
 String readNMEASerialData()
 {
@@ -378,7 +378,7 @@ String readNMEASerialData()
 
 
 //=================================================================================================
-//  GET MESSAGE FROM INCOMMING NMEA MODULE RESPONSE AND VALIDATE IT'S INTEGRITY
+//  GET DATA FROM NMEA MESSAGES
 //=================================================================================================
 bool extractNMEAData(String response, String* dataArray, int dataCount)
 {
